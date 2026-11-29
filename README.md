@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Gabriel Hatano Rocha" />
+<img src="assets/banner.svg" width="100%" alt="Gabriel Hatano Rocha: fastfetch" />
 
 <p>
   <a href="https://www.linkedin.com/in/gabrielhatano/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>

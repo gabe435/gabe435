@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="538" viewBox="0 0 980 538">
+<defs><linearGradient id="borda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cba6f7"/><stop offset="1" stop-color="#89b4fa"/></linearGradient><linearGradient id="nome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cba6f7"/><stop offset="1" stop-color="#89b4fa"/></linearGradient></defs>
+<style>.a{opacity:0;animation:aparece .25s ease-out forwards}@keyframes aparece{to{opacity:1}}.cursor{animation:pisca 1.1s steps(1) infinite}@keyframes pisca{50%{opacity:0}}</style>
+<rect x="3" y="3" width="974" height="532" rx="14" fill="#1e1e2e" stroke="url(#borda)" stroke-width="3"/>
+<g font-family="'JetBrains Mono','Cascadia Code','Fira Code',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" xml:space="preserve">
+<text x="40" y="54"><tspan fill="#cba6f7">gabe435</tspan><tspan fill="#6c7086"> in </tspan><tspan fill="#89b4fa">~</tspan><tspan fill="#cba6f7"> ❯ </tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.50s">f</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.57s">a</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.64s">s</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.71s">t</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.78s">f</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.85s">e</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.92s">t</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:0.99s">c</tspan><tspan fill="#cdd6f4" class="a" style="animation-delay:1.06s">h</tspan></text>
+<text x="40" y="94" class="a" style="animation-delay:1.48s"><tspan fill="#89b4fa">              .',;::::;,'.</tspan></text>
+<text x="40" y="114" class="a" style="animation-delay:1.53s"><tspan fill="#89b4fa">          .';:cccccccccccc:;,.</tspan></text>
+<text x="40" y="134" class="a" style="animation-delay:1.59s"><tspan fill="#89b4fa">       .;cccccccccccccccccccccc;.</tspan></text>
+<text x="40" y="154" class="a" style="animation-delay:1.65s"><tspan fill="#89b4fa">     .:cccccccccccccccccccccccccc:.</tspan></text>
+<text x="40" y="174" class="a" style="animation-delay:1.70s"><tspan fill="#89b4fa">   .;ccccccccccccc;.:</tspan><tspan fill="#cdd6f4">dddl</tspan><tspan fill="#89b4fa">:.;ccccccc;.</tspan></text>
+<text x="40" y="194" class="a" style="animation-delay:1.75s"><tspan fill="#89b4fa">  .:ccccccccccccc;</tspan><tspan fill="#cdd6f4">OWMKOOXMWd</tspan><tspan fill="#89b4fa">;ccccccc:.</tspan></text>
+<text x="40" y="214" class="a" style="animation-delay:1.81s"><tspan fill="#89b4fa"> .:ccccccccccccc;</tspan><tspan fill="#cdd6f4">KMM</tspan><tspan fill="#89b4fa">c;cc;</tspan><tspan fill="#cdd6f4">xMM</tspan><tspan fill="#89b4fa">c;ccccccc:.</tspan></text>
+<text x="40" y="234" class="a" style="animation-delay:1.86s"><tspan fill="#89b4fa"> ,cccccccccccccc;</tspan><tspan fill="#cdd6f4">MMM</tspan><tspan fill="#89b4fa">.;cc;;</tspan><tspan fill="#cdd6f4">WW</tspan><tspan fill="#89b4fa">:;cccccccc,</tspan></text>
+<text x="40" y="254" class="a" style="animation-delay:1.92s"><tspan fill="#89b4fa"> :cccccccccccccc;</tspan><tspan fill="#cdd6f4">MMM</tspan><tspan fill="#89b4fa">.;cccccccccccccccc:</tspan></text>
+<text x="40" y="274" class="a" style="animation-delay:1.98s"><tspan fill="#89b4fa"> :ccccccc;</tspan><tspan fill="#cdd6f4">oxOOOo</tspan><tspan fill="#89b4fa">;</tspan><tspan fill="#cdd6f4">MMM000k</tspan><tspan fill="#89b4fa">.;cccccccccccc:</tspan></text>
+<text x="40" y="294" class="a" style="animation-delay:2.03s"><tspan fill="#89b4fa"> cccccc;</tspan><tspan fill="#cdd6f4">0MMKxdd</tspan><tspan fill="#89b4fa">:;</tspan><tspan fill="#cdd6f4">MMMkdd</tspan><tspan fill="#89b4fa">c.;cccccccccccc;</tspan></text>
+<text x="40" y="314" class="a" style="animation-delay:2.08s"><tspan fill="#89b4fa"> ccccc;</tspan><tspan fill="#cdd6f4">XMO</tspan><tspan fill="#89b4fa">';cccc;</tspan><tspan fill="#cdd6f4">MMM</tspan><tspan fill="#89b4fa">.;cccccccccccccccc'</tspan></text>
+<text x="40" y="334" class="a" style="animation-delay:2.14s"><tspan fill="#89b4fa"> ccccc;</tspan><tspan fill="#cdd6f4">MMo</tspan><tspan fill="#89b4fa">;ccccc;</tspan><tspan fill="#cdd6f4">MMW</tspan><tspan fill="#89b4fa">.;ccccccccccccccc;</tspan></text>
+<text x="40" y="354" class="a" style="animation-delay:2.19s"><tspan fill="#89b4fa"> ccccc;</tspan><tspan fill="#cdd6f4">0MN</tspan><tspan fill="#89b4fa">c.ccc.</tspan><tspan fill="#cdd6f4">xMMd</tspan><tspan fill="#89b4fa">;ccccccccccccccc;</tspan></text>
+<text x="40" y="374" class="a" style="animation-delay:2.25s"><tspan fill="#89b4fa"> cccccc;</tspan><tspan fill="#cdd6f4">dNMWXXXWM0</tspan><tspan fill="#89b4fa">:;cccccccccccccc:,</tspan></text>
+<text x="40" y="394" class="a" style="animation-delay:2.30s"><tspan fill="#89b4fa"> cccccccc;.:</tspan><tspan fill="#cdd6f4">odl</tspan><tspan fill="#89b4fa">:.;cccccccccccccc:,.</tspan></text>
+<text x="40" y="414" class="a" style="animation-delay:2.36s"><tspan fill="#89b4fa"> ccccccccccccccccccccccccccccc:'.</tspan></text>
+<text x="40" y="434" class="a" style="animation-delay:2.42s"><tspan fill="#89b4fa"> :ccccccccccccccccccccccc:;,..</tspan></text>
+<text x="40" y="454" class="a" style="animation-delay:2.47s"><tspan fill="#89b4fa">  ':cccccccccccccccc::;,.</tspan></text>
+<text x="430" y="94" font-weight="700" class="a" style="animation-delay:1.48s"><tspan fill="url(#nome)">gabe435</tspan><tspan fill="#cdd6f4">@</tspan><tspan fill="url(#nome)">github</tspan></text>
+<text x="430" y="114" fill="#6c7086" class="a" style="animation-delay:1.53s">──────────────</text>
+<text x="430" y="134" class="a" style="animation-delay:1.59s"><tspan fill="#cba6f7" font-weight="700">Nome</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Gabriel Hatano Rocha</tspan></text>
+<text x="430" y="154" class="a" style="animation-delay:1.65s"><tspan fill="#cba6f7" font-weight="700">Curso</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Desenv. de Software Multiplataforma</tspan></text>
+<text x="430" y="174" class="a" style="animation-delay:1.70s"><tspan fill="#cba6f7" font-weight="700">Faculdade</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">FATEC São José dos Campos</tspan></text>
+<text x="430" y="194" class="a" style="animation-delay:1.75s"><tspan fill="#cba6f7" font-weight="700">OS</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Fedora Linux 44</tspan></text>
+<text x="430" y="214" class="a" style="animation-delay:1.81s"><tspan fill="#cba6f7" font-weight="700">WM</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Hyprland (config em Lua)</tspan></text>
+<text x="430" y="234" class="a" style="animation-delay:1.86s"><tspan fill="#cba6f7" font-weight="700">Tema</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Catppuccin Mocha</tspan></text>
+<text x="430" y="254" class="a" style="animation-delay:1.92s"><tspan fill="#cba6f7" font-weight="700">Editor</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">VS Code</tspan></text>
+<text x="430" y="274" class="a" style="animation-delay:1.98s"><tspan fill="#cba6f7" font-weight="700">Linguagens</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Python, Bash, Lua, HTML, CSS</tspan></text>
+<text x="430" y="294" class="a" style="animation-delay:2.03s"><tspan fill="#cba6f7" font-weight="700">Dados</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Pandas, Matplotlib, MySQL</tspan></text>
+<text x="430" y="314" class="a" style="animation-delay:2.08s"><tspan fill="#cba6f7" font-weight="700">Web</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Flask, Bootstrap</tspan></text>
+<text x="430" y="334" class="a" style="animation-delay:2.14s"><tspan fill="#cba6f7" font-weight="700">Agora</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">assistente de voz com IA no desktop</tspan></text>
+<text x="430" y="354" class="a" style="animation-delay:2.19s"><tspan fill="#cba6f7" font-weight="700">Curto</tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">ricing, automação e dados</tspan></text>
+<g class="a" style="animation-delay:2.30s"><rect x="430" y="381" width="24" height="16" rx="3" fill="#f38ba8"/><rect x="460" y="381" width="24" height="16" rx="3" fill="#fab387"/><rect x="490" y="381" width="24" height="16" rx="3" fill="#f9e2af"/><rect x="520" y="381" width="24" height="16" rx="3" fill="#a6e3a1"/><rect x="550" y="381" width="24" height="16" rx="3" fill="#94e2d5"/><rect x="580" y="381" width="24" height="16" rx="3" fill="#89b4fa"/><rect x="610" y="381" width="24" height="16" rx="3" fill="#cba6f7"/><rect x="640" y="381" width="24" height="16" rx="3" fill="#f5c2e7"/></g>
+<g class="a" style="animation-delay:2.73s">
+<text x="40" y="494"><tspan fill="#cba6f7">gabe435</tspan><tspan fill="#6c7086"> in </tspan><tspan fill="#89b4fa">~</tspan><tspan fill="#cba6f7"> ❯ </tspan></text>
+<rect class="cursor" x="174.4" y="481" width="9" height="17" fill="#cba6f7"/>
+</g>
+</g></svg>
