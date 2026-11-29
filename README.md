@@ -58,4 +58,4 @@ Meu portfólio pessoal.
 
 <img src="https://streak-stats.demolab.com?user=gabe435&theme=catppuccin-mocha&hide_border=true&locale=pt_BR" alt="Sequência de commits" />
 
-<img width="100%" src="https://ghchart.rshah.org/cba6f7/gabe435" alt="Calendário de contribuições" />
+<img width="100%" src="https://raw.githubusercontent.com/gabe435/gabe435/output/minhoca.svg" alt="Minhoca comendo as contribuições" />
