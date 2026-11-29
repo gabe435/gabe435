@@ -45,9 +45,9 @@ Projeto integrado do 1º semestre da FATEC SJC (equipe InovaCredito). Painel em 
 Site institucional responsivo para uma assessoria de corrida.
 `HTML5` `CSS3` `Bootstrap 5`
 
-**[Portfólio](https://gabe435.github.io/portfolio/)**
-Meu portfólio pessoal.
-`HTML5` `CSS3` `Bootstrap 5`
+**[Portfólio](https://gabe435.github.io/portfolio/)** ([código](https://github.com/gabe435/portfolio))
+Meu portfólio acadêmico, feito à mão sem framework: projetos com capturas de tela, currículo, certificados e contato numa página só, com animações de entrada e rolagem e layout responsivo.
+`HTML5` `CSS3` `JavaScript`
 
 ### Estatísticas
 
